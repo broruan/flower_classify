@@ -1,0 +1,6 @@
+flower_classify
+flower_classify.exe
+*.o
+*.obj
+build/
+dist/
