@@ -55,7 +55,7 @@ flower_classify/
 Windows（MinGW）：
 
 ```bash
-gcc -std=c11 -Wall -Wextra -O2 -Iinclude -o flower_classify.exe src/main.c src/iris_knn.c
+gcc -std=c11 -Wall -Wextra -O2 -Iinclude -o flower_classify.exe src/main.c src/iris_knn.c -lm
 ```
 
 Linux / macOS：
@@ -68,17 +68,26 @@ gcc -std=c11 -Wall -Wextra -O2 -Iinclude -o flower_classify src/main.c src/iris_
 
 ## 运行方法
 
+建议先打开命令行，进入项目根目录后运行程序，这样可以看到完整输出。
+程序在 Windows 下会自动把控制台输出设置为 UTF-8，避免中文乱码。
+
 Windows：
 
 ```bash
+cd D:\assignment\flower_classify
 flower_classify.exe
 ```
 
 Linux / macOS：
 
 ```bash
+cd /path/to/flower_classify
 ./flower_classify
 ```
+
+如果在 Windows 下直接双击 `flower_classify.exe`，程序结束前会提示“按回车键退出”，这样窗口不会马上关闭。
+
+如果不是在项目根目录运行，程序会自动尝试读取 exe 所在目录下的 `data/iris-data.txt.txt`。
 
 默认参数：
 
